@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Bharat Jobs - India and overseas recruitment platform">
+<title>Bharat Jobs | Every Career. Every Opportunity.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">BJ</span><span>BHARAT <b>JOBS</b><small>Every Career. Every Opportunity.</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  <nav id="mainNav">
+    <a href="#india">India Jobs</a><a href="#ngo">NGO & Skills</a><a href="overseas.html">Overseas Jobs</a>
+    <a href="#updates">HR & Laws</a><a href="employers.html">For Employers</a>
+    <a class="nav-cta" href="admin.html">Admin</a>
+  </nav>
+</header>
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">INDIA'S MULTI-SECTOR CAREER PLATFORM</span>
+    <h1>Find the work.<br><em>Build your future.</em></h1>
+    <p>Discover opportunities across NGOs, skill development, IT, BPO, corporate sectors and international destinations.</p>
+    <form class="searchbar" id="jobSearch">
+      <input id="keyword" placeholder="Job title, skill or department" aria-label="Job title or skill">
+      <select id="jobArea" aria-label="Job location"><option value="">All locations</option><option>India</option><option>Overseas</option></select>
+      <button class="btn btn-primary">Search jobs</button>
+    </form>
+    <div class="hero-links"><a href="#india">Explore India jobs →</a><a href="overseas.html">Explore overseas jobs →</a></div>
+  </div>
+  <div class="hero-panel">
+    <div class="panel-top"><span class="pulse"></span> CAREER OPPORTUNITIES</div>
+    <div class="stat-grid"><div><b>26+</b><span>India sectors planned</span></div><div><b>40+</b><span>Overseas role groups planned</span></div><div><b>2</b><span>Candidate & employer portals</span></div><div><b>1</b><span>Unified platform</span></div></div>
+    <div class="panel-note">A growing platform for candidates, employers and recruitment partners.</div>
+  </div>
+</section>
+
+<section class="trust-strip"><span>NGO & SOCIAL IMPACT</span><span>SKILL DEVELOPMENT</span><span>PRIVATE & CORPORATE</span><span>INTERNATIONAL CAREERS</span></section>
+
+<section class="section" id="india">
+  <div class="section-heading"><div><span class="eyebrow">EXPLORE OPPORTUNITIES</span><h2>Jobs by industry</h2><p>Browse roles by the sector you work in.</p></div><a class="text-link" href="sectors.html">View all sectors →</a></div>
+  <div class="sector-grid" id="sectorGrid"></div>
+</section>
+
+<section class="feature-band" id="ngo">
+  <div><span class="eyebrow light">FLAGSHIP HIRING DEPARTMENT</span><h2>NGO & Skill Development Careers</h2><p>Dedicated opportunities for NGOs, training partners, vocational institutes, CSR projects and social-impact organisations.</p>
+  <div class="tag-list"><span>Project Manager</span><span>Centre Head</span><span>ToT Trainer</span><span>Mobilizer</span><span>Placement Officer</span><span>MIS Executive</span></div>
+  <a class="btn btn-light" href="sectors.html#ngo">Explore NGO & skill jobs</a></div>
+  <div class="feature-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="feature-icon">✦</div><div class="feature-caption">Skills • Opportunity • Impact</div></div>
+</section>
+
+<section class="section overseas-preview">
+  <div class="section-heading"><div><span class="eyebrow">GLOBAL OPPORTUNITIES</span><h2>Take your skills overseas</h2><p>Select a destination, view its currency in INR and explore relevant job categories.</p></div><a class="text-link" href="overseas.html">Explore countries →</a></div>
+  <div class="country-preview">
+    <div class="country-tile"><span>🇦🇪</span><b>United Arab Emirates</b><small>AED · INR conversion</small></div>
+    <div class="country-tile"><span>🇸🇦</span><b>Saudi Arabia</b><small>SAR · INR conversion</small></div>
+    <div class="country-tile"><span>🇶🇦</span><b>Qatar</b><small>QAR · INR conversion</small></div>
+    <div class="country-tile"><span>🇩🇪</span><b>Germany</b><small>EUR · INR conversion</small></div>
+  </div>
+  <p class="notice">Exchange rates on the Overseas page are indicative API rates, not guaranteed bank or remittance rates. Work eligibility and visa rules must be checked for each vacancy.</p>
+</section>
+
+<section class="section split-section" id="updates">
+  <div><span class="eyebrow">EMPLOYMENT KNOWLEDGE</span><h2>Workplace rules.<br>Clear information.</h2><p>Separate information hubs for employees and employers covering labour laws, PF, ESIC, wages, workplace policies and official notifications.</p><a class="btn btn-outline" href="updates.html">Explore HR & legal updates</a></div>
+  <div class="info-cards"><article><span class="info-icon">♙</span><h3>For employees</h3><p>Understand workplace rights, wages, leave, social security and employment conditions.</p></article><article><span class="info-icon">▤</span><h3>For employers</h3><p>Follow compliance updates, payroll information, workplace policies and official rules.</p></article></div>
+</section>
+
+<section class="cta-section"><span class="eyebrow light">JOIN BHARAT JOBS</span><h2>Hiring talent or looking for work?</h2><p>Connect candidates and organisations through one recruitment platform.</p><div class="cta-actions"><a class="btn btn-light" href="candidate.html">I am a job seeker</a><a class="btn btn-ghost" href="employers.html">I am an employer</a></div></section>
+</main>
+<footer><a class="brand footer-brand" href="index.html"><span class="brand-mark">BJ</span><span>BHARAT <b>JOBS</b><small>Every Career. Every Opportunity.</small></span></a><div>© <span id="year"></span> Bharat Jobs. Opportunities are subject to employer verification.</div><a href="admin.html">Admin access</a></footer>
+<script src="app.js"></script>
+</body></html>
